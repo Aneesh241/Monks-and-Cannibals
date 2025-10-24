@@ -229,14 +229,14 @@ Score tracking and ranking system (approximately 120 lines):
 │ Bank Status & Boat Contents             │
 ├─────────────────────────────────────────┤
 │                                         │
-│    [Monks & Cannibals on Left Bank]    │
+│    [Monks & Cannibals on Left Bank]     │
 │                                         │
 │  ████████         [BOAT]        ████████│
 │  LEFT                              RIGHT│
-│   BANK     ═══════════════════    BANK │
+│  BANK     ═══════════════════      BANK │
 │  ████████                       ████████│
 │                                         │
-│    [Monks & Cannibals on Right Bank]   │
+│    [Monks & Cannibals on Right Bank]    │
 │                                         │
 └─────────────────────────────────────────┘
 ```
@@ -560,3 +560,4 @@ This is an educational project created for the Nand2Tetris platform.
 ---
 
 **Enjoy the game and happy puzzle solving! 🧩**
+
